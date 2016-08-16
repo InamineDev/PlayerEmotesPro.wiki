@@ -2,7 +2,7 @@ Default Files:
 
 [config.yml](https://github.com/WillyBee55/EmotesPro/wiki/Default-Config.yml)
 
-messages.yml
+[messages.yml](https://github.com/WillyBee55/EmotesPro/wiki/Default-Messages.yml)
 
 custom.yml
 
