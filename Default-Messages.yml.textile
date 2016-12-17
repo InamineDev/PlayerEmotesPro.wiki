@@ -1,5 +1,4 @@
 <pre><code>
-
 cooldown-message: "&9You're on cooldown from using emote commands!"
 reload-message: "&aMessages, config, custom emotes, and GUI settings reloaded!"
 noPermissions: "&cYou do not have permission to use this command!"
@@ -85,5 +84,4 @@ other-wink: "&b%player%&b winks at %target%&b!"
 
 self-laugh: "&b%player%&b laughs!"
 other-laugh: "&b%player%&b laughs at %target%&b!"
-
 </code></pre>
