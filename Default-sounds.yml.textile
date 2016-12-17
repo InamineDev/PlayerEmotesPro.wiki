@@ -1,0 +1,6 @@
+<pre><code>
+## Used for emotes without a defined sound and emotes with a broken sound!
+## Sounds for 1.9 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+## Sounds for 1.8 http://docs.codelanx.com/Bukkit/1.8/org/bukkit/Sound.html
+default: none
+</code></pre>
