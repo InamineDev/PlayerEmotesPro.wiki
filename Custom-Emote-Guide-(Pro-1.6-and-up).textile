@@ -39,7 +39,7 @@ The Emote is now complete. The whole thing should now look like:
 If you want to add a sound to this emote, add |yay: "RECORD_BLOCKS"| to the sounds.yml file. 
 The sounds are simply those from Minecraft, and can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html 
 Let's also give yay the happy_swirl particle and the animated winky face as well as a hologram saying |YAAAAY|
-Inside of particles.yml, enter |yay: "happy_swirl|
+Inside of particles.yml, enter |yay: "happy_swirl"|
 In faces.yml, add |yay: "anim_wink"|
 In the holograms.yml file, put in |yay: "YAAAAY"| (You can use color and format codes)
 
