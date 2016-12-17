@@ -33,7 +33,7 @@ The Emote is now complete. The whole thing should now look like:
     self: "&3%player% says: Yippeee!"
     other: "&3%player% cheers for %target%"
     permission: "emotes.use.yay"
-</code></pre>
+</code></5.e>
 
 5. Now, there's still more we can do to make this the most custom experience EVER! You can save and close custom.yml at this point. Open up the sounds.yml, faces.yml, holograms.yml, and particles.yml. 
 If you want to add a sound to this emote, add |yay: "RECORD_BLOCKS"| to the sounds.yml file. 
