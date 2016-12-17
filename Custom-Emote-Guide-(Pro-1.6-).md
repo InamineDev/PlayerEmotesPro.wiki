@@ -8,8 +8,6 @@ When you see something surrounded with pipes, like |this|, use the string inside
 
 1. Open up custom.yml in Notepad++. This is found in /plugins/EmotesPro.
 
-Add "yay" to the list
-
 2. Create a new entry under |Custom| named |yay| (It's case sensitive).
 
 3. Create a permission for the emote, by making an entry under |yay| called |permission:|. We'll make the permission |"emotes.use.yay"| so the whole entry should look like
