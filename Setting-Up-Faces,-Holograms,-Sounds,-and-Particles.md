@@ -16,11 +16,6 @@ face:
 
 particles:
   use: false
-## if this is true, particles will be seen by all players on the target and player using the emote
-## if it is false, only the target and the player using the emote will see the particles!
-  global: true
-## If the target should have the particle effect as well!
-  target: true
   radius: 50
   
 holograms:
@@ -63,12 +58,22 @@ eat: ENTITY_PLAYER_BURP
 </code></pre>
 
 ### Particles:
-This file takes the prenamed particles from Emotes Pro. The names can be found on the project page.
-This is not case sensitive.
+This file takes the preset styles, a particle type, and a color for colorable particle effects. (if you put a color on a non colorable effect, nothing happens)
 <pre><code>
-default: hearts_heart
-bow: happy_swirl
-eat: snow_egg
+default:
+  style: none
+flirt:
+  style: egg
+  particle: reddust
+  color: "213,153,222"
+spin:
+  style: rain
+bow:
+  style: halo
+  particle: dragonbreath
+beg:
+  style: swirl
+  particle: totem
 </code></pre>
 This will make all emotes that are not Bow or Eat have the hearts_heart particle effect, since it's the default. You can, like with sounds and faces, use the "none" tag for both default and for specific emotes, based on how you want to use it.
 The bow emote will make a swirl around the player using the happy villager particle.
