@@ -3,6 +3,7 @@
 [Setting Up Emote Effects](https://github.com/InamineDev/EmotesPro/wiki/Setting-Up-Faces,-Holograms,-Sounds,-and-Particles)
 
 [Custom Emote Guide for Emotes Pro 1.6+](https://github.com/WillyBee55/EmotesPro/wiki/Custom-Emote-Guide-(Pro-1.6-and-up))
+
 [Custom Emote Guide](https://github.com/WillyBee55/EmotesPro/wiki/How-to-Create-a-Custom-Emote)
 
 # Default Files:
