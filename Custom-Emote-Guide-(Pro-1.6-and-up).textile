@@ -1,7 +1,7 @@
-This guide is only for versions of Emotes PRO 1.6 and above. If you're using a lower version or you are using the free version, use the other guide.
+This guide is only for versions of Emotes PRO 1.6 and above. If you're using a lower version please update for bug fixes, new features, and support.
 
 Player Emotes Pro 1.6+ - How to Create Custom a Emote
-This guide will show you how to set up your own Custom Emote with Custom Emotes PRO.
+This guide will show you how to set up your own Custom Emote with Player Emotes PRO.
 
 First off, close Notepad. Don't use that. Use Notepad++ or Notepadqq for yml files.
 When you see something surrounded with pipes, like |this|, use the string inside the pipes. If something is surrounded in pipes and double quotes, like |"this"| include the quotes.
