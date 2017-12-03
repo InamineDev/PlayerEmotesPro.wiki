@@ -4,34 +4,43 @@
 # Keep everything lower case, use proper spacing, no tabs!
 # Use the Material name! An example can be found below, not all default emotes are in the GUI, only those listed.
 # Custom emotes can be put in the gui
-gui:
-  self-name: "&3EMOTES &a-- &9Self Emote!"
-  other-name: "&3EMOTES &a-- &9Targeted Emote!"
-  select-type-name: "&3EMOTES &a-- &9Select type!"
-  pick-player-name: "&3EMOTES &a-- &9Select Target!"
-  indiv-item: "clay_brick"
-  indiv-name: "&bSelf Emote"
-  indiv-lore:
-    - '&9Click to use an'
-    - '&9emote on yourself!'
-  multi-item: "brick"
-  multi-name: "&bTargeted Emote"
-  multi-lore:
-    - '&9Click to use an'
-    - '&9emote on someone!'
-  poke: ### Must be the name of the emote
-    name: "&bPoke!" ## Can be anything with any color codes
-    lore: ## Should be able to handle as many lines as you wish
-      - "&3Click me to"
-      - "&3poke someone!"
-    ## Use the item name or item number, and put the data below
-    item-id: "stick" 
-    ## Meta data for glass, wool, and other things
-    data: 0
-    ## Amount in the GUI (1-64)
-    amount: 1
-    ## If this emote is a custom made emote, make this true, if it is part of the default emotes, make this false
-    custom: false
+type-select: "&6&lType Select Menu"
+target-select: "&6&lTarget Select Menu"
+self-emote-select: "&6&lSelf Emote Selection"
+targeted-emote-select: "&6&lTargeted Emote Selection"
 
+self-emote-name: "&6&l&oSelf Emote"
+targeted-emote-name: "&6&l&oTarget Emote"
 
+close-menu: "&4Close Emote Menu"
+last-menu: "&aLast Menu"
+last-page: "&a<- Last Page"
+next-page: "&aNext Page ->"
+info-icon:
+  title: "&6&oEMOTES MENU"
+  menu: "&bMenu: &a%menu%"
+  page: "&bPage: &a#%page%"
+  target: "&bTarget: &a%target%"
+  
+poke: ### Must be the name of the emote
+  name: "&bPoke!"
+  lore: ## Should be able to handle as many lines as you wish
+    - "&3Click me to"
+    - "&3do some poking!"
+  ## Use the item name or item number, and put the data below
+  item-id: "stick" 
+  ## Meta data for glass, wool, and other things
+  data: 0
+  ## Amount in the GUI (1-64)
+  amount: 1
+dance: ### Must be the name of the emote
+  name: "&dDance!"
+  lore: ## Should be able to handle as many lines as you wish
+    - "&3Start dancing!"
+  ## Use the item name or item number, and put the data below
+  item-id: "jukebox"
+  ## Meta data for glass, wool, and other things
+  data: 0
+  ## Amount in the GUI (1-64)
+  amount: 1
 </code></pre>
