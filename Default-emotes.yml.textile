@@ -1,0 +1,413 @@
+<pre><code>
+highfive:
+  icon: rabbit_foot
+  command: highfive
+  permission: emotes.use.highfive
+  self: '&e*%player%&e goes for a highfive!&e*'
+  other: '&e*%player%&e highfives %target%!&e*'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: '&3*highfive*'
+  face: cool
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&3Highfive? Highfive.'
+hug:
+  icon: red_rose
+  command: hug
+  permission: emotes.use.hug
+  self: '&e*%player%&e opens their arms for a &c♥hug♥&e*'
+  other: '&e*%player% &chugs ♥&e%target%&c♥&e*'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: anim_heart
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&4Give your mate a big ol'' hug!'
+kiss:
+  icon: raw_fish
+  command: kiss
+  permission: emotes.use.kiss
+  self: '&b%player%&b puckers up!'
+  other: '&b%player%&b kisses %target%&b!'
+  action-bar: false
+  particle:
+    style: heart
+    effect: heart
+    color: ''
+  sound: ''
+  hologram: ''
+  face: wink
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&cGive ''em a kiss!'
+dance:
+  icon: jukebox
+  command: dance
+  permission: emotes.use.dance
+  self: '&b%player%&b does a dance!'
+  other: '&b%player%&b dances with %target%&b!'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: RECORD_13
+  hologram: ''
+  face: frog
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&9Dance like crazy!'
+dropin:
+  icon: diamond_pickaxe
+  command: dropin
+  permission: emotes.use.dropin
+  self: '&3%player% wants to know where we''re droppin'''
+  other: '&3%player% and %target% are dropping towers!'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: derp
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&4&o&lWHERE WE DROPPIN BOIS'
+dab:
+  icon: totem
+  command: dab
+  permission: emotes.use.dab
+  self: '&bYa boi %player% just dabbed on some haters'
+  other: '&c&oOOOF. %target% just got dabbed on by %player%!'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: cool
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&a&o&lDab on the haters???!! &f&l<o/'
+applaud:
+  icon: note_block
+  command: applaud
+  permission: emotes.use.applaud
+  self: '&3%player% starts to clap! Nobody knows why, but it was 16 years ago and
+    they haven''t stopped. Please help.'
+  other: '&4%target% is getting all of the applause they could dream of from %player%!'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: anim_deal
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&aJust clap. Do it. What could go wrong?'
+explode:
+  icon: tnt
+  command: explode
+  permission: emotes.use.explode
+  self: '&4... oh dear. It looks like %player% just ate some lit tnt.'
+  other: '&a%player% just tossed a primed block of TNT at %target%! Uh oh!'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: dead
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&cCome on, let''s play with some explosives!'
+eat:
+  icon: bread
+  command: eat
+  permission: emotes.use.eat
+  self: '&e%player% starts to chow down on this amazing meal. Why isn''t anyone joining
+    in?'
+  other: '&d%player% and %target% sit down for an excellent meal of steak, potatoes,
+    and other food things. Probably veggies were involved but we''ll never know.'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: sandwich
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 20
+    lightning: false
+    command: ''
+  tagline: '&3Hungry?'
+wink:
+  icon: eye_of_ender
+  command: wink
+  permission: emotes.use.wink
+  self: '&aIs something in %player%''s eye, or are they trying to wink?'
+  other: '&aPSSST! &eI think %player% just winked at %target%!'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: anim_wink
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&f&l;)'
+beg:
+  icon: gold_ingot
+  command: beg
+  permission: emotes.use.beg
+  self: '&bUgh, %player% won''t stop begging for stuff, can someone just give them
+    something so they''ll go away?'
+  other: '&c%player%''s begging for anything from %target%. Doubt it''ll work though.'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: sad
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&eSpare some change?'
+poke:
+  icon: stick
+  command: poke
+  permission: emotes.use.poke
+  self: '&a%player% sneaks up behind a stranger and pokes them in the ear.'
+  other: '&d%target% is getting tired of being poked by %player%.'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: tongue
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&e*poke*'
+die:
+  icon: bone
+  command: die
+  permission: emotes.use.die
+  self: '&cOh.. %player% just died I think. Guess they shouldn''t swim in lava.'
+  other: '&4%target% just had %player% die in their arms. Good thing there''s a respawn
+    button or that''d be awkward.'
+  action-bar: false
+  particle:
+    style: ''
+    effect: ''
+    color: ''
+  sound: ''
+  hologram: ''
+  face: dead
+  item-splash:
+    item: ''
+    data: ''
+    style: ''
+    enchanted: false
+    glowing: false
+  effects:
+    potion:
+      effect: ''
+      power: 0
+    health: 0
+    hunger: 0
+    lightning: false
+    command: ''
+  tagline: '&7ded.'
+icon: Stone
+command: ''
+permission: emotes.use.
+self: ''
+other: ''
+action-bar: false
+particle:
+  style: ''
+  effect: ''
+  color: ''
+sound: ''
+hologram: ''
+face: none
+item-splash:
+  item: ''
+  data: ''
+  style: ''
+  enchanted: false
+  glowing: false
+effects:
+  potion:
+    effect: ''
+    power: 0
+  health: 0
+  hunger: 0
+  lightning: false
+  command: ''
+tagline: ''
+
+</code></pre>
