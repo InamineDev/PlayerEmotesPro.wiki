@@ -1,3 +1,0 @@
-<pre><code>
-highfive: "&3*Highfives*"
-</code></pre>
