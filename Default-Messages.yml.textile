@@ -20,88 +20,31 @@ cannot-emote-vchat: "&cYou cannot use an Emote in this channel!"
 ignore-on: "&aNow ignoring Emotes!"
 ignore-off: "&aNo longer ignoring Emotes!"
 
-
-## Emotes
-# %player% - Player using the emote
-# %target% - target of the emote
-
-highfive:
-  self: "&b%player%&b goes for a highfive!"
-  other: "&b%player%&b highfives %target%&b!"
-
-hug:
-  self: "&b%player%&b opens their arms for a hug!"
-  other: "&b%player%&b hugs %target%&b"
+prompts:
+  enter-emote-name: "&aPlease enter the name of the Emote!"
+  enter-icon-material: "&aEnter the material name for the Icon"
+  enter-permission: "&aEnter the permission needed to use this Emote"
+  enter-command: "&aEnter the command you would like the Emote to use &e(Don't add the slash)"
+  enter-self-message: "&aEnter the message for when the player targets themself"
+  enter-other-message: "&aEnter the message for when the player targets someone else"
+  enter-sound: "&aEnter the name of the sound you would like to use. &eCheck here for the full list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html"
+  enter-hologram: "&aEnter the desired text for the hologram"
+  enter-tagline: "&aEnter the description that will be displayed on the emote list"
+  enter-particle-type: "&aEnter the particle type! Use this link for a reference: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html"
+  enter-color: "&aChoose your custom color! Use the RRR,GGG,BBB format! &e(Example: 25,120,0)"
+  enter-splash-style: "&aEnter the desired splash style. (none, circle, trail, or rain)"
+  enter-splash-material: "&aEnter the name of the material to be used for the splash"
+  enter-splash-data: "&aEnter the data amount for the item"
+  enter-health: "&aHow much should the health change by?"
+  enter-hunger: "&aHow much should the hunger change by?"
+  enter-potion-type: "&aEnter the type of potion to use"
+  enter-potion-power: "&aEnter the power of the potion"
+  enter-effect-command: "&aEnter the command the emote should run"
+  invalid-cancel: "&cType 'cancel' to stop"
+  invalid-spaces: "&cCannot contain spaces"
+  invalid-slash: "&cCannot contain slashes"
+  invalid-range: "&cMust be between 0 and 255"
+  invalid-material: "&cThat's not a correct material"
+  invalid-number: "&cMust be a number"
   
-kiss:
-  self: "&b%player%&b puckers up!"
-  other: "&b%player%&b kisses %target%&b!"
-  
-slap:
-  self: "&b%player%&b slaps themself!"
-  other: "&b%player%&b slaps %target%&b!"
-  
-flirt:
-  self: "&b%player%&b flirts"
-  other: "&b%player%&b flirts with %target%&b"
-  
-dance:
-  self: "&b%player%&b does a dance!"
-  other: "&b%player%&b dances with %target%&b!"
-  
-smile:
-  self: "&b%player%&b smiles."
-  other: "&b%player%&b smiles at %target%&b."
-  
-raspberry:
-  self: "&b%player%&b blows a raspberry!"
-  other: "&b%player%&b blows a raspberry at %target%&b!"
-  
-thumbsup:
-  self: "&b%player%&b gives a thumbs up!"
-  other: "&b%player%&b gives a thumbs up to %target%&b!"
-  
-applaud:
-  self: "&b%player%&b claps!"
-  other: "&b%player%&b claps for %target%&b!"
-  
-bark:
-  self: "&b%player%&b barks!"
-  other: "&b%player%&b barks at %target%&b!"
-  
-beg:
-  self: "&b%player%&b stats begging!"
-  other: "&b%player%&b begs %target%&b!"
-  
-bow:
-  self: "&b%player%&b bows!"
-  other: "&b%player%&b bows to %target%&b!"
-  
-cheer:
-  self: "&b%player%&b cheers!"
-  other: "&b%player%&b cheers for %target%&b!"
-  
-cry:
-  self: "&b%player%&b starts crying."
-  other: "&b%player%&b cries on %target%&b."
-  
-eat:
-  self: "&b%player%&b eats a snack!"
-  other: "&b%player%&b eats with %target%&b"
-  
-greet:
-  self: "&b%player%&b greets everyone!"
-  other: "&b%player%&b greets %target%&b!"
-  
-poke:
-  self: "&b%player%&b pokes themself!"
-  other: "&b%player%&b pokes %target%&b!"
-  
-wink:
-  self: "&b%player%&b winks!"
-  other: "&b%player%&b winks at %target%&b!"
-  
-laugh:
-  self: "&b%player%&b laughs!"
-  other: "&b%player%&b laughs at %target%&b!"
 </code></pre>
