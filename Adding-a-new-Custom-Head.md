@@ -24,7 +24,7 @@ Once that's in, reload Player Emotes Pro, and you're all set.
 ## Making an Animated face?
 Making an animated face is a couple extra steps, but still very simple to do.\
 To start, name your animated emote, starting with `anim_` and add the numbers 1-4 below it. Like this:\
-![Format](https://image.ibb.co/dPPrsU/animhead.png)
+![Format](https://image.ibb.co/dPPrsU/animhead.png)\
 Once you're done that, just put the string for each head after each number, like this:\
-![Completed Animated Head](https://preview.ibb.co/mJLQK9/animhead2.png)
+![Completed Animated Head](https://preview.ibb.co/mJLQK9/animhead2.png)\
 Please note, in the given example I used the same head 3 times to extend the view of that head before giving the face some glowing eyes, but you can have 4 different heads for animated heads.
