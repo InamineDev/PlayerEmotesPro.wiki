@@ -18,6 +18,7 @@ target-see-emote: true
 ## (Action bar, Face, Holograms)
 emote-length: 4
 
+
 ## This requires Action Bar API
 action-bar:
   use: true
@@ -33,18 +34,14 @@ action-bar:
   ## While setting the below to 0 would work, this makes things more efficient!
   use-cooldown: false
   ## Time between each emote (This will not create a queue of any sort, if you use an emote during that cooldown, it will not do anything in the action bar
-  # Also note, if this is lower than emote-lenght, emotes will replace the first before it has ended
+  # Also note, if this is lower than emote-length, emotes will replace the first before it has ended
   cooldown: 5
-
-## When use is set to true, all inventories in the plugin will fill empty slots with the item listed below
-fill-gui:
-  use: true
-  item: "160"
-  data: "3"
-  ## menus that you don't want filled with items! use ( typeselect pickplayer selfemote otheremote )
-  exlude:
-    - pickplayer
-
+  
+interact-menu:
+  use: false
+  shift-right-click: true
+  right-click: true
+    
 item:
   use: false
   ## This will give a player the item when they join IF THEY DON'T HAVE ONE
@@ -74,18 +71,16 @@ sound:
 face:
   use: true
   ## This option allows you to stop the plugin from putting a head on someone with a helmet
-  ## Player Emotes Pro replaces the helmet after the emote-length exprices if you have this on.
+  ## Player Emotes Pro replaces the helmet after the emote-length expires if you have this on.
   replace-helmets: false
 
 particles:
   use: true
-## if this is true, particles will be seen by all players on the target and player using the emote
-## if it is false, only the target and the player using the emote will see the particles!
-  global: true
-## If the target should have the particle effect as well!
-  target: true
   radius: 50
   
 holograms:
+  use: true
+  
+item-splash:
   use: true
 </code></pre>
