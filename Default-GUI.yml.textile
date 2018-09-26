@@ -1,16 +1,122 @@
 <pre><code>
-
 ## ICONS / GUI Menu Things
 # Keep everything lower case, use proper spacing, no tabs!
 # Use the Material name! An example can be found below, not all default emotes are in the GUI, only those listed.
 # Custom emotes can be put in the gui
 type-select: "&6&lType Select Menu"
 target-select: "&6&lTarget Select Menu"
-self-emote-select: "&6&lSelf Emote Selection"
-targeted-emote-select: "&6&lTargeted Emote Selection"
+emote-select: "&6&lEmote Selection"
+
+built:
+  home:
+    menu-title: "&6&lBuilt Emote Home"
+    create-name: "&aCreate an Emote"
+    edit-name: "&eEdit an Emote"
+    delete-name: "&cDelete an Emote"
+  create:
+    menu-title: "&6&lCreate an Emote"
+    head-title: "&6&lFace Selection"
+    item-splash:
+      name: "&e&oItem Splash"
+      lore:
+        - "&dItem: %item%"
+        - "&dData: %data%"
+        - "&dStyle: %style%"
+        - "&dEnchanted: %enchanted%"
+        - "&dGlowing: %glowing%"
+      menu: "&6&lItem Splash"
+      style: "&3Splash Style"
+      material: "&3Material"
+      data: "&3Data"
+      enchanted: "&3Enchanted"
+      glowing: "&3Glowing"
+    particle-menu:
+      title: "&6&lParticle Creation"
+      type: "&cParticle Type"
+      style:
+        menu: "&cParticle Style"
+        static-helix: "&aStatic Helix"
+        static-halo: "&aStatic Halo"
+        static-heart: "&aStatic Heart"
+        static-ring: "&aStatic Ring"
+        static-egg: "&aStatic Egg"
+        explosion: "&3Explosion"
+        rain: "&3Rain"
+        helix: "&9Helix"
+        halo: "&9Halo"
+        heart: "&9Heart"
+        ring: "&9Ring"
+        egg: "&9Egg"
+        trail: "&9Trail"
+        wave: "&9Wave"      
+      color: "&cParticle Color"
+    create:
+      name: "&a&lCREATE"
+      lore:
+        - "&fSave this emote"
+        - "&fwith these settings!"
+    reset:
+      name: "&4&lRESET"
+      lore:
+        - "&cDelete all settings and start fresh"
+        - "&c&lThis cannot be undone!"
+    notice:
+      name: "&e! Notice !"
+      lore:
+        - "&eAnything left here when you close this"
+        - "&emenu will stay saved until you reset it,"
+        - "&efinish it, or the server is shut down."
+    name:
+      name: "&e&oEmote Name"
+    icon:
+      name: "&eIcon"
+    self:
+      name: "&eSelf Message"
+    targeted:
+      name: "&eTargeted Message"
+    command:
+      name: "&eCommand"
+    permission:
+      name: "&ePermission"
+    sound:
+      name: "&e&oSound Effect"
+    actionbar:
+      name: "&e&oAction Bar"
+      lore:
+        - "&f%used%"
+    particle:
+      name: "&e&oParticle"
+      lore:
+        - "&fEffect: %effect%"
+        - "&fStyle: %style%"
+        - "&fColor: %color%"
+    hologram:
+      name: "&e&oHologram"
+    face:
+      name: "&e&oFace"
+    effects:
+      menu: "&1Effects"
+      lightning: "&eLightning"
+      potiontype: "&dPotion Effect"
+      potionpower: "&dPotion Strength"
+      hunger: "&6Hunger"
+      health: "&4Health"
+      command: "&2Command"
+      name: "&e&oEffects"
+      lore: 
+        - "&3Lightning: %lightning%"
+        - "&3Potion Type: %potiontype%"
+        - "&3Potion Power: %potionpower%"
+        - "&3Hunger: %hunger%"
+        - "&3Health: %health%"
+        - "&3Command: %command%"
+    lore:
+      name: "&e&oTagline"
+
 
 self-emote-name: "&6&l&oSelf Emote"
 targeted-emote-name: "&6&l&oTarget Emote"
+built-emote-name: "&6&l&oEmote Builder"
 
 close-menu: "&4Close Emote Menu"
 last-menu: "&aLast Menu"
@@ -21,26 +127,4 @@ info-icon:
   menu: "&bMenu: &a%menu%"
   page: "&bPage: &a#%page%"
   target: "&bTarget: &a%target%"
-  
-poke: ### Must be the name of the emote
-  name: "&bPoke!"
-  lore: ## Should be able to handle as many lines as you wish
-    - "&3Click me to"
-    - "&3do some poking!"
-  ## Use the item name or item number, and put the data below
-  item-id: "stick" 
-  ## Meta data for glass, wool, and other things
-  data: 0
-  ## Amount in the GUI (1-64)
-  amount: 1
-dance: ### Must be the name of the emote
-  name: "&dDance!"
-  lore: ## Should be able to handle as many lines as you wish
-    - "&3Start dancing!"
-  ## Use the item name or item number, and put the data below
-  item-id: "jukebox"
-  ## Meta data for glass, wool, and other things
-  data: 0
-  ## Amount in the GUI (1-64)
-  amount: 1
 </code></pre>
