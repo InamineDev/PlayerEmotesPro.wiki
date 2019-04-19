@@ -22,6 +22,7 @@ ignore-off: "&aNo longer ignoring Emotes!"
 
 prompts:
   enter-emote-name: "&aPlease enter the name of the Emote!"
+  enter-display-name: "&aEnter the display name for this Emote! (Allows for color codes and capitalization)"
   enter-icon-material: "&aEnter the material name for the Icon"
   enter-permission: "&aEnter the permission needed to use this Emote"
   enter-command: "&aEnter the command you would like the Emote to use &e(Don't add the slash)"
@@ -46,5 +47,4 @@ prompts:
   invalid-range: "&cMust be between 0 and 255"
   invalid-material: "&cThat's not a correct material"
   invalid-number: "&cMust be a number"
-  
 </code></pre>
