@@ -13,6 +13,8 @@ built:
     create-name: "&aCreate an Emote"
     edit-name: "&eEdit an Emote"
     delete-name: "&cDelete an Emote"
+    suggest-name: "&3Add Suggestion"
+    view-name: "&3View Suggestions"
   create:
     menu-title: "&6&lCreate an Emote"
     head-title: "&6&lFace Selection"
@@ -55,6 +57,11 @@ built:
       lore:
         - "&fSave this emote"
         - "&fwith these settings!"
+    suggest:
+      name: "&a&lSAVE SUGGESTION"
+      lore:
+        - "&fAdd this emote to the"
+        - "&fsuggested Emotes!"
     reset:
       name: "&4&lRESET"
       lore:
@@ -66,8 +73,16 @@ built:
         - "&eAnything left here when you close this"
         - "&emenu will stay saved until you reset it,"
         - "&efinish it, or the server is shut down."
+    suggestion-notice:
+      name: "&aSuggestion!"
+      lore:
+        - "&eThe Emote you are currently building is"
+        - "&ea &lSuggestion&e and will not be added to"
+        - "&ethe main menu until approved by an Admin!"
     name:
       name: "&e&oEmote Name"
+    display-name:
+      name: "&a&oEmote Display Name"
     icon:
       name: "&eIcon"
     self:
@@ -97,6 +112,8 @@ built:
     effects:
       menu: "&1Effects"
       lightning: "&eLightning"
+      glow: "&bGlow"
+      bats: "&8Bats"
       potiontype: "&dPotion Effect"
       potionpower: "&dPotion Strength"
       hunger: "&6Hunger"
@@ -105,6 +122,8 @@ built:
       name: "&e&oEffects"
       lore: 
         - "&3Lightning: %lightning%"
+        - "&3Glow: %glow%"
+        - "&3Bats: %bats%"
         - "&3Potion Type: %potiontype%"
         - "&3Potion Power: %potionpower%"
         - "&3Hunger: %hunger%"
