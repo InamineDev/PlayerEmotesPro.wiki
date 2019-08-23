@@ -165,6 +165,15 @@ post-13:
   delete: 
     material: DIAMOND_SWORD
     amount: 1
+  suggest: 
+    material: WRITABLE_BOOK
+    amount: 1
+  view: 
+    material: BOOK
+    amount: 1
+  suggestion-notice: 
+    material: WRITABLE_BOOK
+    amount: 1
   default-icon: 
     material: STONE
     amount: 1
@@ -214,7 +223,7 @@ post-13:
     material: WHEAT_SEEDS
     amount: 1
   tagline: 
-    material: SIGN
+    material: OAK_SIGN
     amount: 1
     
 
@@ -431,6 +440,18 @@ pre-13:
     amount: 1
   delete: 
     material: DIAMOND_SWORD
+    data: 0
+    amount: 1
+  suggest: 
+    material: BOOK_AND_QUILL
+    data: 0
+    amount: 1
+  view: 
+    material: BOOK
+    data: 0
+    amount: 1
+  suggestion-notice: 
+    material: BOOK_AND_QUILL
     data: 0
     amount: 1
   default-icon: 
