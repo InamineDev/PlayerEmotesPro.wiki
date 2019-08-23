@@ -1,5 +1,412 @@
 <pre><code>
+# ##
+
+# highfive:
+  # display-name: '&3Highfive'
+  # icon: rabbit_foot
+  # command: highfive
+  # permission: emotes.use.highfive
+  # self: '&e*%player%&e goes for a highfive!&e*'
+  # other: '&e*%player%&e highfives %target%!&e*'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: '&3*highfive*'
+  # face: cool
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&3Highfive? Highfive.'
+# hug:
+  # display-name: '&cHug'
+  # icon: red_rose
+  # command: hug
+  # permission: emotes.use.hug
+  # self: '&e*%player%&e opens their arms for a &c♥hug♥&e*'
+  # other: '&e*%player% &chugs ♥&e%target%&c♥&e*'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: anim_heart
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&4Give your mate a big ol'' hug!'
+# kiss:
+  # display-name: '&4Kiss'
+  # icon: raw_fish
+  # command: kiss
+  # permission: emotes.use.kiss
+  # self: '&b%player%&b puckers up!'
+  # other: '&b%player%&b kisses %target%&b!'
+  # action-bar: false
+  # particle:
+    # style: heart
+    # effect: heart
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: wink
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&cGive ''em a kiss!'
+# dance:
+  # display-name: '&5Dance'
+  # icon: jukebox
+  # command: dance
+  # permission: emotes.use.dance
+  # self: '&b%player%&b does a dance!'
+  # other: '&b%player%&b dances with %target%&b!'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: RECORD_13
+  # hologram: ''
+  # face: frog
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&9Dance like crazy!'
+# dropin:
+  # display-name: '&3Drop In'
+  # icon: diamond_pickaxe
+  # command: dropin
+  # permission: emotes.use.dropin
+  # self: '&3%player%&3 wants to know where we''re droppin'''
+  # other: '&3%player%&3 and %target% are dropping towers!'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: derp
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&4&o&lWHERE WE DROPPIN BOIS'
+# dab:
+  # display-name: '&4DAB'
+  # icon: totem
+  # command: dab
+  # permission: emotes.use.dab
+  # self: '&bYa boi %player%&b just dabbed on some haters'
+  # other: '&c&oOOOF. %target%&c&o just got dabbed on by %player%&c&o!'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: cool
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&a&o&lDab on the haters???!! &f&l<o/'
+# applaud:
+  # display-name: '&bApplaud'
+  # icon: note_block
+  # command: applaud
+  # permission: emotes.use.applaud
+  # self: '&3%player%&3 starts to clap! Nobody knows why, but it was 16 years ago and
+    # they haven''t stopped. Please help.'
+  # other: '&4%target%&4 is getting all of the applause they could dream of from %player%&4!'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: anim_deal
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&aJust clap. Do it. What could go wrong?'
+# explode:
+  # display-name: '&4Explode'
+  # icon: tnt
+  # command: explode
+  # permission: emotes.use.explode
+  # self: '&4... oh dear. It looks like %player%&4 just ate some lit tnt.'
+  # other: '&a%player%&a just tossed a primed block of TNT at %target%&a! Uh oh!'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: dead
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&cCome on, let''s play with some explosives!'
+# eat:
+  # display-name: '&3Eat'
+  # icon: bread
+  # command: eat
+  # permission: emotes.use.eat
+  # self: '&e%player%&e starts to chow down on this amazing meal. Why isn''t anyone joining
+    # in?'
+  # other: '&d%player%&d and %target% sit down for an excellent meal of steak, potatoes,
+    # and other food things. Probably veggies were involved but we''ll never know.'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: sandwich
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 20
+    # lightning: false
+    # command: ''
+  # tagline: '&3Hungry?'
+# wink:
+  # display-name: '&1Wink'
+  # icon: eye_of_ender
+  # command: wink
+  # permission: emotes.use.wink
+  # self: '&aIs something in %player%&a''s eye, or are they trying to wink?'
+  # other: '&aPSSST! &eI think %player%&a just winked at %target%&a!'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: anim_wink
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&f&l;)'
+# beg:
+  # display-name: '&eBeg'
+  # icon: gold_ingot
+  # command: beg
+  # permission: emotes.use.beg
+  # self: '&bUgh, %player%&b won''t stop begging for stuff, can someone just give them
+    # something so they''ll go away?'
+  # other: '&c%player%&c''s begging for money from %target%&c. Doubt it''ll work though.'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: sad
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&eSpare some change?'
+# poke:
+  # display-name: '&9Poke'
+  # icon: stick
+  # command: poke
+  # permission: emotes.use.poke
+  # self: '&a%player%&a sneaks up behind a stranger and pokes them in the ear.'
+  # other: '&d%target%&d is getting tired of being poked by %player%&d.'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: tongue
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&e*poke*'
+# die:
+  #display-name: '&8Die'
+  # icon: bone
+  # command: die
+  # permission: emotes.use.die
+  # self: '&cOh.. %player%&c just died I think. Guess they shouldn''t swim in lava.'
+  # other: '&4%target%&4 just had %player%&4 die in their arms. Good thing there''s a respawn
+    # button or that''d be awkward.'
+  # action-bar: false
+  # particle:
+    # style: ''
+    # effect: ''
+    # color: ''
+  # sound: ''
+  # hologram: ''
+  # face: dead
+  # item-splash:
+    # item: ''
+    # data: ''
+    # style: ''
+    # enchanted: false
+    # glowing: false
+  # effects:
+    # potion:
+      # effect: ''
+      # power: 0
+    # health: 0
+    # hunger: 0
+    # lightning: false
+    # command: ''
+  # tagline: '&7ded.'
+
+
+
+
+#######
+# |
+# |   Post 1.13 Icon Materials
+# V
+#######
 highfive:
+  display-name: '&3Highfive'
   icon: rabbit_foot
   command: highfive
   permission: emotes.use.highfive
@@ -29,7 +436,8 @@ highfive:
     command: ''
   tagline: '&3Highfive? Highfive.'
 hug:
-  icon: red_rose
+  display-name: '&cHug'
+  icon: poppy
   command: hug
   permission: emotes.use.hug
   self: '&e*%player%&e opens their arms for a &c♥hug♥&e*'
@@ -58,7 +466,8 @@ hug:
     command: ''
   tagline: '&4Give your mate a big ol'' hug!'
 kiss:
-  icon: raw_fish
+  display-name: '&4Kiss'
+  icon: COD
   command: kiss
   permission: emotes.use.kiss
   self: '&b%player%&b puckers up!'
@@ -87,6 +496,7 @@ kiss:
     command: ''
   tagline: '&cGive ''em a kiss!'
 dance:
+  display-name: '&5Dance'
   icon: jukebox
   command: dance
   permission: emotes.use.dance
@@ -116,11 +526,12 @@ dance:
     command: ''
   tagline: '&9Dance like crazy!'
 dropin:
+  display-name: '&3Drop In'
   icon: diamond_pickaxe
   command: dropin
   permission: emotes.use.dropin
-  self: '&3%player% wants to know where we''re droppin'''
-  other: '&3%player% and %target% are dropping towers!'
+  self: '&3%player%&3 wants to know where we''re droppin'''
+  other: '&3%player%&3 and %target% are dropping towers!'
   action-bar: false
   particle:
     style: ''
@@ -145,11 +556,12 @@ dropin:
     command: ''
   tagline: '&4&o&lWHERE WE DROPPIN BOIS'
 dab:
-  icon: totem
+  display-name: '&1D&eA&4B'
+  icon: totem_of_undying
   command: dab
   permission: emotes.use.dab
-  self: '&bYa boi %player% just dabbed on some haters'
-  other: '&c&oOOOF. %target% just got dabbed on by %player%!'
+  self: '&bYa boi %player%&b just dabbed on some haters'
+  other: '&c&oOOOF. %target%&c&o just got dabbed on by %player%&c&o!'
   action-bar: false
   particle:
     style: ''
@@ -174,12 +586,13 @@ dab:
     command: ''
   tagline: '&a&o&lDab on the haters???!! &f&l<o/'
 applaud:
+  display-name: '&aApplaud'
   icon: note_block
   command: applaud
   permission: emotes.use.applaud
-  self: '&3%player% starts to clap! Nobody knows why, but it was 16 years ago and
+  self: '&3%player%&3 started clapping! Nobody knows why, but it was 16 years ago and
     they haven''t stopped. Please help.'
-  other: '&4%target% is getting all of the applause they could dream of from %player%!'
+  other: '&4%target%&4 is getting all of the applause they could dream of from %player%&4!'
   action-bar: false
   particle:
     style: ''
@@ -204,11 +617,12 @@ applaud:
     command: ''
   tagline: '&aJust clap. Do it. What could go wrong?'
 explode:
+  display-name: '&4&lEXPLODE'
   icon: tnt
   command: explode
   permission: emotes.use.explode
-  self: '&4... oh dear. It looks like %player% just ate some lit tnt.'
-  other: '&a%player% just tossed a primed block of TNT at %target%! Uh oh!'
+  self: '&4... oh dear. It looks like %player%&4 just ate some lit tnt.'
+  other: '&a%player%&a just tossed a primed block of TNT at %target%&a! Uh oh!'
   action-bar: false
   particle:
     style: ''
@@ -233,12 +647,13 @@ explode:
     command: ''
   tagline: '&cCome on, let''s play with some explosives!'
 eat:
+  display-name: '&dEat'
   icon: bread
   command: eat
   permission: emotes.use.eat
-  self: '&e%player% starts to chow down on this amazing meal. Why isn''t anyone joining
+  self: '&e%player%&e starts to chow down on this amazing meal. Why isn''t anyone joining
     in?'
-  other: '&d%player% and %target% sit down for an excellent meal of steak, potatoes,
+  other: '&d%player%&d and %target% sit down for an excellent meal of steak, potatoes,
     and other food things. Probably veggies were involved but we''ll never know.'
   action-bar: false
   particle:
@@ -264,11 +679,12 @@ eat:
     command: ''
   tagline: '&3Hungry?'
 wink:
-  icon: eye_of_ender
+  display-name: '&9WINK'
+  icon: ender_eye
   command: wink
   permission: emotes.use.wink
-  self: '&aIs something in %player%''s eye, or are they trying to wink?'
-  other: '&aPSSST! &eI think %player% just winked at %target%!'
+  self: '&aIs something in %player%&a''s eye, or are they trying to wink?'
+  other: '&aPSSST! &eI think %player%&a just winked at %target%&a!'
   action-bar: false
   particle:
     style: ''
@@ -293,12 +709,13 @@ wink:
     command: ''
   tagline: '&f&l;)'
 beg:
+  display-name: '&eBeg'
   icon: gold_ingot
   command: beg
   permission: emotes.use.beg
-  self: '&bUgh, %player% won''t stop begging for stuff, can someone just give them
+  self: '&bUgh, %player%&b won''t stop begging for stuff, can someone just give them
     something so they''ll go away?'
-  other: '&c%player%''s begging for anything from %target%. Doubt it''ll work though.'
+  other: '&c%player%&c''s begging for money from %target%&c. Doubt it''ll work though.'
   action-bar: false
   particle:
     style: ''
@@ -323,11 +740,12 @@ beg:
     command: ''
   tagline: '&eSpare some change?'
 poke:
+  display-name: '&bPoke'
   icon: stick
   command: poke
   permission: emotes.use.poke
-  self: '&a%player% sneaks up behind a stranger and pokes them in the ear.'
-  other: '&d%target% is getting tired of being poked by %player%.'
+  self: '&a%player%&a sneaks up behind a stranger and pokes them in the ear.'
+  other: '&d%target%&d is getting tired of being poked by %player%&d.'
   action-bar: false
   particle:
     style: ''
@@ -352,11 +770,12 @@ poke:
     command: ''
   tagline: '&e*poke*'
 die:
+  display-name: '&8Die'
   icon: bone
   command: die
   permission: emotes.use.die
-  self: '&cOh.. %player% just died I think. Guess they shouldn''t swim in lava.'
-  other: '&4%target% just had %player% die in their arms. Good thing there''s a respawn
+  self: '&cOh.. %player%&c just died I think. Guess they shouldn''t swim in lava.'
+  other: '&4%target%&4 just had %player%&4 die in their arms. Good thing there''s a respawn
     button or that''d be awkward.'
   action-bar: false
   particle:
@@ -381,33 +800,4 @@ die:
     lightning: false
     command: ''
   tagline: '&7ded.'
-icon: Stone
-command: ''
-permission: emotes.use.
-self: ''
-other: ''
-action-bar: false
-particle:
-  style: ''
-  effect: ''
-  color: ''
-sound: ''
-hologram: ''
-face: none
-item-splash:
-  item: ''
-  data: ''
-  style: ''
-  enchanted: false
-  glowing: false
-effects:
-  potion:
-    effect: ''
-    power: 0
-  health: 0
-  hunger: 0
-  lightning: false
-  command: ''
-tagline: ''
-
 </code></pre>
