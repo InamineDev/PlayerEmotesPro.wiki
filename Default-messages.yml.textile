@@ -20,6 +20,9 @@ cannot-emote-vchat: "&cYou cannot use an Emote in this channel!"
 ignore-on: "&aNow ignoring Emotes!"
 ignore-off: "&aNo longer ignoring Emotes!"
 
+emote-saved: "&aEmote Saved! Try it out in the menu!"
+emote-suggested: "&eEmote Suggestion Saved! An admin can approve this in the View Suggestion menu!"
+
 prompts:
   enter-emote-name: "&aPlease enter the name of the Emote!"
   enter-display-name: "&aEnter the display name for this Emote! (Allows for color codes and capitalization)"
@@ -28,7 +31,7 @@ prompts:
   enter-command: "&aEnter the command you would like the Emote to use &e(Don't add the slash)"
   enter-self-message: "&aEnter the message for when the player targets themself"
   enter-other-message: "&aEnter the message for when the player targets someone else"
-  enter-sound: "&aEnter the name of the sound you would like to use. &eCheck here for the full list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html"
+  enter-sound: "&aEnter the name of the sound you would like to use. &eCheck here for the full list for 1.13+: &6https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html &eor pre 1.13: &6https://helpch.at/docs/1.12.2/org/bukkit/Sound.html"
   enter-hologram: "&aEnter the desired text for the hologram"
   enter-tagline: "&aEnter the description that will be displayed on the emote list"
   enter-particle-type: "&aEnter the particle type! Use this link for a reference: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html"
