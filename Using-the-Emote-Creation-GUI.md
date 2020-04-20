@@ -13,7 +13,10 @@ Same as before, when you click on these it will get you to type the message into
 You can use placeholders here for these messages, or any placeholder from PlaceholderAPI:<br>
 %player% - The Display Name of the player using the emote (If they have any nickname or prefixes set, these may be displayed too<br>
 %playername% - This is just the players name, no nicknames or prefixes<br>
-%target% - This is the name of the targeted player, and will obviously only work with the targeted emote message
+%target% - This is the name of the targeted player, and will obviously only work with the targeted emote message<br>
+
+Now that we have our messages and a general idea of the emotes theme, we can create a Tag Line.<br>
+On the menu under the spot for the icon, there is an icon to put in the emotes tag ling. This will be what is shown in the emotes menu to players.<br>
 
 Once you get the messages in you can go through the rest of the settings and modify them to your liking.<br>
 The Action bar and Hologram will require ActionBarApi and HolographicDisplays
@@ -25,9 +28,28 @@ Next up is potion effects. You can set the strength and type with the two icons.
 After that is the hunger icon, which is the same thing as the health, just for hunger.<br>
 Then we have the command effect. This is probably the most useful effect, simply because it allows the plugin to link up in one way or another with pretty much every plugin. The command uses the console to send the command, and uses %player% as the placeholder for the players name.<br>
 
-For effects, particles, and item splash they all have sub-menus, and have all of the options there for anything within those menus.
+The Particles menu has 3 submenus, but the color one is only used if your chosen particle has that option.<br>
+We'll start with Particle Style, in the middle.<br>
+As of writing this there are 14 particle effects, with some of them being static versions of the animated ones. There are 2 that do not need a particle type set, these are Explosion and Rain. The rest of them will use the particle type that we'll set up next.<br>
+When you click Particle Type, it will close the window and prompt you to write into chat what particle you want. In that prompt you'll also be given a link that will show you the list of all of the particle types. Simply type in the name of the particle you want, and it'll be added. If it's one of the ones like Redstone or Spell, you'll be able to add a color as well. To do this, we just use the 3rd menu in the particle menu, for color.<br>
+In the color menu you'll have several options for the color, but then there is another option for a complete rgb input, so you can get even more specific.<br>
 
-Once you're done, just click save and it'll be ready to use right away!
+Next up we have Item Splash.<br>
+First option in the Item Splash menu is the Splash Style.<br>
+As of writing this, we have 3 styles. Rain, Circle, and Trail. Simply type in chat the one you want to use, or none, and we'll move on to the next thing.<br>
+Next up is the material to be used. This one is the same as when you select the icon for the emote, it just asks you for a material in the chat.<br>
+The next icon is for material data. If you are post 1.13 you won't need to use this, if you are still using a version before 1.13 and you want a specific color of wool or anything else that uses data, click on this and type in the data number you want.<br>
+Next are the toggles for glowing and enchanted. These just give the Item Splash a couple more options so you can customize it to the exact way you want.<br>
+
+Lastly we have Armor Stands!<br>
+These were added in PlayerEmotesPro 2.5 so if you haven't updated yet, you'll have to do that first before using these.<br>
+Click on the Armor Stand Menu. If you're on 2.5 or 2.5.0.1 you'll have the option right away to select the armor stand gesture you wish to use. Simply click on the one you want, and you're done. <br>
+If you're on 2.5.1+ you'll be brought to a menu where you can equip any items you want to the armor stand. Bring an item from your own inventory and click on a slot with it. The menu will copy what it needs, and your item will return to your inventory.<br>
+There are also a couple of options for making the armor stand glow and make it a mini armor stand.<br>
+Once you've got those things configured how you like, click on the armor stand icon to select your gesture.<br>
+
+
+Once you're done, just click the Create or save button and it'll be ready to use right away!
 
 ***
 
