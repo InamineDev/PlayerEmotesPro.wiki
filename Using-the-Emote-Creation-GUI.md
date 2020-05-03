@@ -6,9 +6,11 @@ If you are an Admin, click create emote _(emotes.build.create)_<br>
 First thing you'll want to change is the Emote Name, which is the first item in the screen.<br>
 When you click the icon, it will close the window and you will be instructed to type the Emote Name into chat.<br>
 Once you do this and hit enter, the window will open again, and the Display name, permission, and command will be automatically populated. If you want to change any of them from the default, simply click on them and type what you want them to be into chat.<br>
-The display name supports color and format codes, so you can make it look good for the Emotes Menu.
+The display name supports color and format codes, so you can make it look good for the Emotes Menu.<br>
+Next we'll look at the Category. These are setup in your config, and by default, all emotes are in the "default" category. If you don't use categories, you can skip this step, but if you do, just click this, and enter in chat the name of the category you wish to use. <br>
+Lastly, before moving on to the actual effects of the emote, we'll look at the slot. By default it will be -1. This simply means it won't take a specific slot, and will go into the an available one after the emotes that specify slots are placed. You can click on this and set a slot. Remember, slot numbers start at 0, not 1.<br>
 
-Once you've settled on a name, display name, command, and permission node, we need to move on to the Messages.<br>
+Once you've settled on a name, display name, command, permission node, category, and slot, we need to move on to the Messages.<br>
 Same as before, when you click on these it will get you to type the message into chat.<br>
 You can use placeholders here for these messages, or any placeholder from PlaceholderAPI:<br>
 %player% - The Display Name of the player using the emote (If they have any nickname or prefixes set, these may be displayed too<br>
