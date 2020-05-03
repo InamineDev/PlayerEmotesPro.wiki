@@ -7,6 +7,7 @@
 # |______| |__| \/ |__|  \___/     |__|    |______|  |_____|
 #
 
+debug: false
 
 ## How long a player without the bypass permission node must wait between uses of emotes!
 emote-cooldown: 5
@@ -17,7 +18,48 @@ target-see-emote: true
 ## All actions now use this number for how long they last.
 ## (Action bar, Face, Holograms)
 emote-length: 4
-
+show-all: true
+blocked:
+  material: GRAY_DYE
+  ## This lore will be ADDED to the tagline that the emote uses
+  lore:
+    - "&cNo Permission!"
+    - "&cPurchase Emotes with /buy"
+category:
+  use: true
+  list:
+    summer:
+      slot: 12
+      material: "pufferfish"
+      amount: 1
+      name: "&eSummer Emotes"
+      lore:
+        - "&aAll of the Summer Emotes!"
+        - "&7%available%/%all%"
+    christmas:
+      slot: 13
+      material: "HEAD:santa"
+      amount: 1
+      name: "&cChristmas Emotes"
+      lore:
+        - "&aAll of the Christmas Time Emotes"
+        - "&7%available%/%all%"
+    actions:
+      slot: 14
+      material: "rabbit_foot"
+      amount: 1
+      name: "&bActions/Emotions"
+      lore:
+        - "&aEmotes to show actions and emotions"
+        - "&7%available%/%all%"
+    default:
+      slot: 22
+      material: "chest"
+      amount: 1
+      name: "&3The Rest!"
+      lore:
+        - "&aAll of the other Emotes!"
+        - "&7%available%/%all%"
 
 ## This requires Action Bar API
 action-bar:
